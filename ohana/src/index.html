@@ -1,0 +1,60 @@
+<body>
+  <div class="container">
+    <h1>Faça seu Pedido</h1>
+    <form id="formPedido">
+      
+      <label>Nome completo</label>
+      <input type="text" name="nome" placeholder="Seu nome" required />
+      
+       <label>Telefone / WhatsApp</label>
+      <input type="tel" name="telefone" placeholder="(00) 00000-0000" required />
+
+      <label>Endereço de entrega</label>
+      <textarea name="endereco" placeholder="Rua, número, bairro, cidade..." required></textarea>
+
+<label>Selecione a Peça</label>
+<div class="catalogo-grid">
+
+  <label class="card-peca">
+    <input type="radio" name="peca" value="Moletom Quiksilver" data-preco="150.00" required>
+    <div class="card-conteudo">
+      <img src="https://www.overboard.com.br/moletom-masculino-quiksilver-full-logo-0477312015/p?srsltid=AfmBOorUB86EiEi3RF7W6DcstRIV-Yan1yb0OONsrqel1kxJlwhNOIqB" alt="Moletom">
+      <span>Moletom Quiksilver</span>
+      <small>R$ 150,00</small>
+    </div>
+  </label>
+
+  <label class="card-peca">
+    <input type="radio" name="peca" value="Camisa Oakley" data-preco="60.90">
+    <div class="card-conteudo">
+      <img src="https://www.backwash.com.br/produto/camiseta-oakley-o-bark-ss-tee-color-white-90322?srsltid=AfmBOordxczuWRNh3bo_WzpvKXXTHpyPIk28pwTuybpRQXcG6OTyU5DU" alt="Camisa">
+      <span>Camisa Oakley</span>
+      <small>R$ 60,90</small>
+    </div>
+  </label>
+</div>
+
+<!-- Campo de preço que será preenchido automático -->
+<label>Preço (R$ )</label>
+<input type="number" name="preco" id="inputPreco" readonly />
+
+      
+       <label>Tamanho</label>
+      <select name="tamanho" required>
+        <option value="">Selecione</option>
+        <option>PP</option>
+        <option>P</option>
+        <option>M</option>
+        <option>G</option>
+        <option>GG</option>
+        <option>XGG</option>
+      </select>
+
+      <button type="submit">Enviar Pedido</button>
+      
+    </form>
+    <p id="mensagem"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+
